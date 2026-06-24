@@ -2,4 +2,4 @@
 
 - 🚀 Aspiring AI Engineer
 - 🌱 Learning Python, Web Development & AI
-- 💻 Building projects and exploring new technologies
+- 💻 Building projects and exploring new AI technologies
