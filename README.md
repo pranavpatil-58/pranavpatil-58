@@ -1,5 +1,6 @@
 ## Hi there 👋 I'm Pranav Patil
 
-- 🚀 Aspiring AI Engineer
-- 🌱 Learning Python, Web Development & AI
-- 💻 Building projects and exploring new AI technologies
+- 🚀 Aspiring Software Engineer.
+- 🌱 Learning Python, Java, Web Development & AI.
+- 🪜 Learing Prompt engineeing and Exploring AI tools and technologies.
+- 💻 Building projects.
